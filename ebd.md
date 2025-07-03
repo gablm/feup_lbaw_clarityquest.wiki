@@ -8,7 +8,7 @@
 
 ### 1. Class diagram
 
-![Class Diagram](uploads/288fbf9a474891a3da962646f993b7dc/Untitled.png)
+![Class Diagram](https://github.com/user-attachments/assets/fc6754de-b965-42c9-8e54-3dddd287280f)
 
 _Figure 1: Class Diagram_
 
@@ -165,7 +165,7 @@ Legend:
 | FD1601 | { id } → {old, new, made_at, post_id} |
 | **Normal Form** | BCNF |
 
-All relations are in the Boyce-Codd Normal Form given the way they were represented in the [UML](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/wikis/ebd#1-class-diagram). This means the relation schema is also in BCNF and no relations need to be normalised.
+All relations are in the Boyce-Codd Normal Form given the way they were represented in the [UML](ebd#1-class-diagram). This means the relation schema is also in BCNF and no relations need to be normalised.
 
 ---
 
@@ -1751,7 +1751,7 @@ Also available in full inside the repository [here](https://gitlab.up.pt/lbaw/lb
 
 Changes made to the first submission:
 
-- Mandatory [technical requirements (TR01-TR04)](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/wikis/er#32-technical-requirements) were not highlighted as such, due to converting between Docx and Markdown. They are now.
+- Mandatory [technical requirements (TR01-TR04)](er#32-technical-requirements) were not highlighted as such, due to converting between Docx and Markdown. They are now.
 - Added Badges to Clarifier user stories. (There was a mention of badges in the Business Rules, but no user stories related to them)
 
 GROUP24125, 04/11/2024
