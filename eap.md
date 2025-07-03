@@ -1165,7 +1165,7 @@ _Table 7: Administrator user stories_
 - mike.jones@example.com
 - password-clarityquest
 
-Code version submission available at: **https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/tree/EAP?ref_type=tags**
+Code version submission available at: **https://github.com/gablm/feup_lbaw_clarityquest/tree/EAP?ref_type=tags**
 
 ## Revision history
 
