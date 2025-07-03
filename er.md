@@ -29,7 +29,7 @@ The interface will be adaptive to screen resolution. This means that it should b
 
 For the ClarityQuest application, the actors are represented in Figure 1 and described in Table 1.
 
-![Figure 1: ClarityQuest Actors](uploads/ccc11a26ecd47b9673bc0998a2022548/actors.jpeg)
+![Figure 1: ClarityQuest Actors](https://github.com/user-attachments/assets/c57a53f3-9c55-463e-a4fd-08b5f6fd11c4)
 
 *Figure 1: ClarityQuest Actors*
 
@@ -215,7 +215,7 @@ _*Mandatory Technical Requirements_
 > Sitemap presenting the overall structure of the web application, with each page identified.
 > Multiple instances of the same page are presented as page stacks.
 
-![Figure 2: Sitemap](uploads/70a86ec419bfd0259228952543076456/sitemap.jpeg)
+![Figure 2: Sitemap](https://github.com/user-attachments/assets/6849ed84-7f26-4850-9d28-0d7e1125b594)
 
 ### 2. Wireframes
 
@@ -224,12 +224,12 @@ _*Mandatory Technical Requirements_
 
 #### UI01: Home Page
 
-![Figure 3: Wireframe_for_Home](uploads/182be3425c339a7650acbed642966747/Wireframe_for_Home_Final.png)
+![Figure 3: Wireframe_for_Home](https://github.com/user-attachments/assets/43819d5f-d449-44dd-92a1-3e2efac5e9d5)
 *Figure 3: Homepage (UI01) wireframe*
 
 #### UI11: Question
 
-![Figure 4: Wireframe_for_Question](uploads/ee76844ddbab598ad17dbf678d7b9a83/Wireframe_Question_Final_Final.png)
+![Figure 4: Wireframe_for_Question](https://github.com/user-attachments/assets/fe5ac12b-9138-48eb-bdc3-a13fb95dbc4c)
 *Figure 4: Question (UI11) wireframe*
 
 ***
