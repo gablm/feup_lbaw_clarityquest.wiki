@@ -45,17 +45,17 @@ After starting the image, the website can be accessed via [http://localhost:8001
 
 The website includes contextual help marked by hoverable question marks `[?]`. Hovering over them reveals a short, helpful message. 
 
-![help](https://github.com/user-attachments/assets/17432d65-520d-40c4-8929-1c1ea67e98cf){width=355 height=50}
+![help](https://github.com/user-attachments/assets/17432d65-520d-40c4-8929-1c1ea67e98cf)
 
 We also have a Frequently Asked Questions (FAQ) page for more information.
 
-![faq](https://github.com/user-attachments/assets/15024c89-d5f3-48d5-9c82-22faf02c2901){width=603 height=444}
+![faq](https://github.com/user-attachments/assets/15024c89-d5f3-48d5-9c82-22faf02c2901)
 
 Additionally, when an action fails, an error message or modal will be displayed similar to the examples below:
 
-![error msg](https://github.com/user-attachments/assets/112c2f6f-3cf5-48de-a9da-2fa2ee8c2240){width=336 height=243}
+![error msg](https://github.com/user-attachments/assets/112c2f6f-3cf5-48de-a9da-2fa2ee8c2240)
 
-![image](https://github.com/user-attachments/assets/2d295145-1503-4e4d-ae49-11d73059519e){width=348 height=94}
+![image](https://github.com/user-attachments/assets/2d295145-1503-4e4d-ae49-11d73059519e)
 
 ### 4. Input Validation
 
@@ -76,7 +76,7 @@ For example, the "Reason" field of the `Report Post` form is limited to 100 char
 
 Trying to click "Report" (submit the form) with an empty reason, the following message is shown:
 
-![image](https://github.com/user-attachments/assets/726c1947-239a-4b6b-a259-203b313c731c){width=342 height=234}
+![image](https://github.com/user-attachments/assets/726c1947-239a-4b6b-a259-203b313c731c)
 
 Server-side input data is validated using Laravel `Illuminate`'s Request `validate` function. For the same example used to demonstrate Client-side input validation (submitting a report), the following piece of code is used:
 ```php
@@ -232,7 +232,7 @@ The video presentation can be found on YouTube [here](https://www.youtube.com/wa
 
 Below is an image previewing the first frame of the video:
 
-![video preview](https://github.com/user-attachments/assets/e6486ec2-51d1-4c5b-aec7-b7587fe86adb){width=60%}
+![video preview](https://github.com/user-attachments/assets/e6486ec2-51d1-4c5b-aec7-b7587fe86adb)
 
 ---
 
