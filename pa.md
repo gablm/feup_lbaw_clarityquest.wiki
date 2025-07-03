@@ -10,7 +10,7 @@
 
 #### 1.1. Source code
 
-The final version of the source code can be found [here](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/tree/PA?ref_type=tags).
+The final version of the source code can be found [here](https://github.com/gablm/feup_lbaw_clarityquest/tree/PA).
 
 #### 2.2. Running the project
 
@@ -45,17 +45,17 @@ After starting the image, the website can be accessed via [http://localhost:8001
 
 The website includes contextual help marked by hoverable question marks `[?]`. Hovering over them reveals a short, helpful message. 
 
-![help](uploads/dc3f1ec6079dd2a4b846e5ae33d1cb04/image.png){width=355 height=50}
+![help](https://github.com/user-attachments/assets/17432d65-520d-40c4-8929-1c1ea67e98cf){width=355 height=50}
 
 We also have a Frequently Asked Questions (FAQ) page for more information.
 
-![faq](uploads/54eaa4178f2348ddbf502bd181b935a8/image.png){width=603 height=444}
+![faq](https://github.com/user-attachments/assets/15024c89-d5f3-48d5-9c82-22faf02c2901){width=603 height=444}
 
 Additionally, when an action fails, an error message or modal will be displayed similar to the examples below:
 
-![error msg](uploads/b5c3083b78264e1d69be14cd6073b44e/image.png){width=336 height=243}
+![error msg](https://github.com/user-attachments/assets/112c2f6f-3cf5-48de-a9da-2fa2ee8c2240){width=336 height=243}
 
-![image](uploads/88943d2f47e3369ae06624d9daa48a38/image.png){width=348 height=94}
+![image](https://github.com/user-attachments/assets/2d295145-1503-4e4d-ae49-11d73059519e){width=348 height=94}
 
 ### 4. Input Validation
 
@@ -72,11 +72,11 @@ For example, the "Reason" field of the `Report Post` form is limited to 100 char
   maxlength="100" name="report-reason" required
   placeholder="Enter the reason here..."></textarea>
 ```
-[Question Page, Report Post - Reason field](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/resources/views/questions/show.blade.php?ref_type=heads#L97)
+[Question Page, Report Post - Reason field](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/src/resources/views/questions/show.blade.php?ref_type=heads#L97)
 
 Trying to click "Report" (submit the form) with an empty reason, the following message is shown:
 
-![image](uploads/7dc9bf7da338cadc94d103081234abb4/image.png){width=342 height=234}
+![image](https://github.com/user-attachments/assets/726c1947-239a-4b6b-a259-203b313c731c){width=342 height=234}
 
 Server-side input data is validated using Laravel `Illuminate`'s Request `validate` function. For the same example used to demonstrate Client-side input validation (submitting a report), the following piece of code is used:
 ```php
@@ -92,27 +92,27 @@ This piece of code will return a HTTP code of `500` if the parameters received i
 
 The reports related to Accessibility and Usability can be found in the following files:
 
-* [Accessibility Report](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/docs/Accessibility%20Report.pdf?ref_type=tags)
-* [Usability Report](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/docs/Usability%20Report.pdf?ref_type=tags)
+* [Accessibility Report](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/docs/Accessibility%20Report.pdf?ref_type=tags)
+* [Usability Report](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/docs/Usability%20Report.pdf?ref_type=tags)
 
 ### 6. HTML & CSS Validation
 
 The reports related to validation can be found in the following file:
 
-* [HTML/CSS](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/docs/HTML%20&%20CSS%20Validation%20Report.pdf?ref_type=tags)
+* [HTML/CSS](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/docs/HTML%20&%20CSS%20Validation%20Report.pdf?ref_type=tags)
 
 ### 7. Revisions to the Project
 
-- Updated OpenAPI with new routes: [Link](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/docs/a7_openAPI.yaml?ref_type=tags)
+- Updated OpenAPI with new routes: [Link](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/docs/a7_openAPI.yaml?ref_type=tags)
 - Changes to Database Specification:
-  * Addition of a more realistic populate script: [Link](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L453)
-  * Addition of a table for Password Recovery: [Link](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L215)
-  * Changes to the Users table: [Link](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L82)
+  * Addition of a more realistic populate script: [Link](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L453)
+  * Addition of a table for Password Recovery: [Link](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L215)
+  * Changes to the Users table: [Link](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L82)
     * Added fields: `remember_token`, `google_token`, `x_token`
     * Changed fields: `password` can now be `NULL`
-  * Renaming of tables to fit Laravel's Eloquent standards: [Link](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L76)
-  * Addition of `DELETE` trigger to calculate vote counts when a vote is removed: [Link](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L432)
-  * Changes to behaviours `ON UPDATE` and `ON DELETE`: [Link 1](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L192) [Link 2](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L159)
+  * Renaming of tables to fit Laravel's Eloquent standards: [Link](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L76)
+  * Addition of `DELETE` trigger to calculate vote counts when a vote is removed: [Link](https://github.com/gablm/feup_lbaw_clarityquest/src/database/clarityquest-seed.sql?ref_type=tags#L432)
+  * Changes to behaviours `ON UPDATE` and `ON DELETE`: [Link 1](https://github.com/gablm/feup_lbaw_clarityquest/PA/src/database/clarityquest-seed.sql?ref_type=tags#L192) [Link 2](https://github.com/gablm/feup_lbaw_clarityquest/blob/PA/src/database/clarityquest-seed.sql?ref_type=tags#L159)
 - Changes to User Stories (US):
   * Merged **US37** into **US33**
     * "Highlight" answers is the same as "marking them as correct"
@@ -125,23 +125,23 @@ The reports related to validation can be found in the following file:
 
 #### 8.1. Libraries Used
 
-1. **`laravel/sanctum`** (`^3.2`) [Example](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L31)
+1. **`laravel/sanctum`** (`^3.2`) [Example](https://github.com/gablm/feup_lbaw_clarityquest/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L31)
    - While Laravel includes support for authentication out of the box, Sanctum is an additional library for token-based API authentication.
-2. **`laravel/socialite`** (`^5.16`) [Example](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L31)
+2. **`laravel/socialite`** (`^5.16`) [Example](https://github.com/gablm/feup_lbaw_clarityquest/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L31)
    - Socialite is not included by default. It must be added for OAuth authentication (Google, Facebook, etc.).
-3. **`socialiteproviders/twitter`** (`^4.1`) [Example](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L86)
+3. **`socialiteproviders/twitter`** (`^4.1`) [Example](https://github.com/gablm/feup_lbaw_clarityquest/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L86)
    - This is a third-party extension of Laravel Socialite specifically for Twitter authentication. Not included in Laravel by default.
 
 #### 8.2. Services Used
 
-1. **`MailTrap`** [Example](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/app/Http/Controllers/Auth/RecoveryController.php?ref_type=heads#L48)
+1. **`MailTrap`** [Example](https://github.com/gablm/feup_lbaw_clarityquest/blob/main/src/app/Http/Controllers/Auth/RecoveryController.php?ref_type=heads#L48)
    - Allows the simulation of a SMTP server and catches all mails sent by the application. The inbox of sent emails can be seen at:
      * [Mailtrap - Email Delivery Platform](https://mailtrap.io/inboxes/3334219/messages)
      * Login: <USER>
      * Password: <PASSWORD>
-2. **`Google Cloud`** [Example](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L31)
+2. **`Google Cloud`** [Example](https://github.com/gablm/feup_lbaw_clarityquest/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L31)
    - Provides OAuth authentication services for Google accounts. Required to obtain valid tokens to access Google's APIs.
-3. **`X Developer Console`** [Example](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24125/-/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L86)
+3. **`X Developer Console`** [Example](https://github.com/gablm/feup_lbaw_clarityquest/blob/main/src/app/Http/Controllers/Auth/OAuthController.php?ref_type=heads#L86)
    - Provides OAuth authentication services for X (formerly Twitter) accounts. Required to obtain valid tokens to access X's APIs to obtain the user's unique ID.
 
 #### 8.3 User Stories
@@ -232,7 +232,7 @@ The video presentation can be found on YouTube [here](https://www.youtube.com/wa
 
 Below is an image previewing the first frame of the video:
 
-![video preview](uploads/94a9988fc6773e4e71cead16b40e312b/cq-001.jpeg){width=60%}
+![video preview](https://github.com/user-attachments/assets/e6486ec2-51d1-4c5b-aec7-b7587fe86adb){width=60%}
 
 ---
 
